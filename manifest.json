@@ -1,0 +1,12 @@
+{
+  "id": "calc",
+  "name": "Calc Provider",
+  "version": "0.1.0",
+  "description": "Launcher provider that evaluates expressions with qalc.",
+  "entryPoints": {
+    "main": "Main.qml"
+  },
+  "metadata": {
+    "commandPrefix": "calc"
+  }
+}
