@@ -1,10 +1,17 @@
 {
-  "id": "calc",
+  "id": "calc-provider-plugin",
   "name": "Calc Provider",
   "version": "0.1.0",
+  "minNoctaliaVersion": "4.6.6",
+  "author": "Lyra",
+  "license": "MIT",
+  "repository": "https://github.com/agentoflyra-cmd/calc-plugin-provider",
   "description": "Launcher provider that evaluates expressions with qalc.",
   "entryPoints": {
-    "main": "Main.qml"
+    "launcherProvider": "LauncherProvider.qml"
+  },
+  "dependencies": {
+    "plugins": []
   },
   "metadata": {
     "commandPrefix": "calc"
